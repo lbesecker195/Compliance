@@ -47,3 +47,8 @@ Copied originals (not regenerated):
 
 - briefs/preview.pdf from /workspace/ACLA-Account-Brief-Preview.pdf
 - briefs/full.pdf from /workspace/ACLA-Account-Brief-Full.pdf
+
+## See it live
+
+- [daily compliance and regulation news](https://www.rnews1.com/category/compliance): regulation and enforcement stories, every day
+- [company and market news](https://www.rnews1.com/category/business): the companies and markets behind the briefs
